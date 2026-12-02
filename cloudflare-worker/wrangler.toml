@@ -42,7 +42,7 @@ crons = ["*/3 * * * *", "*/1 * * * *", "0 * * * *", "0 0 * * *", "0 12 * * SUN"]
 
 [[kv_namespaces]]
 binding = "REMINDERS"
-id = "06eb524fc1df4e119f5cbfbc9e3b4af6"
+id = "a04a15593b4d44c3b541dfaf24906c7f"
 
 # STATE: mirror of state.json maintained by the GHA watcher after every
 # successful run. Public GET, auth-required PUT. PWA reads from here for
@@ -50,10 +50,10 @@ id = "06eb524fc1df4e119f5cbfbc9e3b4af6"
 # canonical store and survives CF Worker outage.
 [[kv_namespaces]]
 binding = "STATE"
-id = "e637a6093c6749f183d9112b94eca3de"
+id = "086b6f2e76a54aac9b8b7a52a78f59d8"
 
 [vars]
-GITHUB_REPO = "yuangunn/ktx-srt-watcher"
+GITHUB_REPO = "kimgrim-yang/ktx-srt-watcher"
 # Needed to build the "결제 완료 — 알림 중지" link carried in each reminder.
 # A Worker cannot know its own public hostname, so it has to be told.
 WORKER_URL = "https://ktx-srt-watcher-cron.rms6654.workers.dev"

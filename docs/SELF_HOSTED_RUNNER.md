@@ -26,7 +26,7 @@ Pi OS bookworm은 3.11이라 그대로 됩니다. macOS는 아래 참고.
 
 ## 1) GitHub에서 러너 등록 시작
 
-1. https://github.com/yuangunn/ktx-srt-watcher/settings/actions/runners/new
+1. https://github.com/kimgrim-yang/ktx-srt-watcher/settings/actions/runners/new
    (저장소 → Settings → Actions → Runners → **New self-hosted runner**)
 2. 기기에 맞게 선택:
    - 라즈베리파이 → **Linux / ARM64**
@@ -55,7 +55,7 @@ sudo ./bin/installdependencies.sh
 이어서 Configure:
 
 ```sh
-./config.sh --url https://github.com/yuangunn/ktx-srt-watcher --token <페이지의 토큰>
+./config.sh --url https://github.com/kimgrim-yang/ktx-srt-watcher --token <페이지의 토큰>
 ```
 
 물어보는 것들 — **라벨만 중요합니다**:

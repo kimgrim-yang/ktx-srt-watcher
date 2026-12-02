@@ -23,7 +23,7 @@
 
 set -uo pipefail
 
-REPO="${REPO:-yuangunn/ktx-srt-watcher}"
+REPO="${REPO:-kimgrim-yang/ktx-srt-watcher}"
 WORK_DIR="${WORK_DIR:-.purge-actions-logs}"
 IDS_FILE="$WORK_DIR/run-ids.txt"
 DONE_FILE="$WORK_DIR/done.txt"

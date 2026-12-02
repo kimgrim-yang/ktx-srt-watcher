@@ -32,7 +32,7 @@ jobs:
     runs-on: ubuntu-latest
     # No secret = nothing to deploy with. Skip cleanly instead of failing every
     # push, so a fork (or this repo before step 2 above) stays green.
-    if: github.repository == 'yuangunn/ktx-srt-watcher'
+    if: github.repository == 'kimgrim-yang/ktx-srt-watcher'
     steps:
       - uses: actions/checkout@v4
 

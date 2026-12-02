@@ -64,7 +64,7 @@ jobs:
       - name: Verify the deployed Worker answers
         if: steps.deploy.outputs.skipped != 'true'
         run: |
-          url="https://ktx-srt-watcher-cron.rms6654.workers.dev/health"
+          url="https://ktx-srt-watcher-cron.xotjd9494.workers.dev/health"
           for i in 1 2 3 4 5; do
             code=$(curl -s -o /dev/null -w '%{http_code}' "$url" || true)
             if [ "$code" = "200" ]; then
